@@ -1,0 +1,13 @@
+# Invoice Helper V1.5.1 - Dependencies
+# V1.5.1 优化: 移除 pdfplumber/rapidocr/cv2/onnxruntime
+#   - PDF: pdfplumber → pypdfium2 (单二进制 ~10MB，比 pdfplumber+pdfminer ~15MB 更轻)
+#   - OCR: rapidocr → macOS Vision (原生框架，零体积，中文识别强)
+#   - 预计体积从 ~300MB 降至 ~80MB
+
+PyQt6>=6.4
+Pillow>=10.0
+openpyxl>=3.1
+pypdfium2>=4.0
+
+# 可选: macOS Vision 不可用时（非 macOS 或版本 < 10.15）才装
+# rapidocr-onnxruntime>=1.3

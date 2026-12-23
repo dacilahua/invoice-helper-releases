@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+build/
+dist/
+.pyinstaller-cache/
+*.dmg
+*.app/
+.venv/
+venv/
